@@ -145,7 +145,7 @@ Go to `app.netlify.com/drop`, sign in, and drag the project folder in. Netlify g
 
 ---
 
-## 9. Team (max 4 members — scoring is individual, so everyone should be able to explain every algorithm)
+## 9. Team (3 members — scoring is individual, so everyone should be able to explain every algorithm)
 
 | Name | PRN no. | Contribution |
 |---|---|---|
