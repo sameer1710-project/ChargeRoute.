@@ -147,9 +147,9 @@ Go to `app.netlify.com/drop`, sign in, and drag the project folder in. Netlify g
 
 ## 9. Team (max 4 members — scoring is individual, so everyone should be able to explain every algorithm)
 
-| Name | Roll no. | Contribution |
+| Name | PRN no. | Contribution |
 |---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
+|sameerahamedsyed|250200175|1|
+|Edara Yashwanth Chowdary|250200549|2|
+|KOPPULA VENKATA SAI KISHORE |250200153|3|
+
